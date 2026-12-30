@@ -1,0 +1,33 @@
+[submodule "tools/DiskFlush"]
+	path = tools/DiskFlush
+	url = https://github.com/flype44/DiskFlush.git
+[submodule "tools/Emu68DeviceTree"]
+	path = tools/Emu68DeviceTree
+	url = https://github.com/flype44/Emu68DeviceTree.git
+[submodule "tools/Emu68Edid"]
+	path = tools/Emu68Edid
+	url = https://github.com/flype44/Emu68Edid.git
+[submodule "tools/Emu68Info"]
+	path = tools/Emu68Info
+	url = https://github.com/flype44/Emu68Info.git
+[submodule "tools/Emu68Meter"]
+	path = tools/Emu68Meter
+	url = https://github.com/flype44/Emu68Meter.git
+[submodule "tools/Emu68Reboot"]
+	path = tools/Emu68Reboot
+	url = https://github.com/flype44/Emu68Reboot.git
+[submodule "tools/Emu68Version"]
+	path = tools/Emu68Version
+	url = https://github.com/flype44/Emu68Version.git
+[submodule "tools/vcgencmd"]
+	path = tools/vcgencmd
+	url = https://github.com/flype44/vcgencmd.git
+[submodule "tools/vcmailbox"]
+	path = tools/vcmailbox
+	url = https://github.com/flype44/vcmailbox.git
+[submodule "utilities/SolidWindow"]
+	path = utilities/SolidWindow
+	url = https://github.com/flype44/SolidWindow.git
+[submodule "utilities/WebSpeedTest"]
+	path = utilities/WebSpeedTest
+	url = https://github.com/flype44/WebSpeedTest.git
