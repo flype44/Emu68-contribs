@@ -10,7 +10,6 @@ Each tool keeps its own repository, documentation and releases; they are linked 
 
 | Tool | What it does |
 |---|---|
-| [DiskFlush](https://github.com/flype44/DiskFlush) | flushes the pending writes of the file systems |
 | [Emu68DeviceTree](https://github.com/flype44/Emu68DeviceTree) | MUI browser of `devicetree.resource` |
 | [Emu68Edid](https://github.com/flype44/Emu68Edid) | dumps and decodes the EDID of the screen |
 | [Emu68Info](https://github.com/flype44/Emu68Info) | reports on Emu68, the Raspberry Pi and the Amiga |
@@ -22,12 +21,13 @@ Each tool keeps its own repository, documentation and releases; they are linked 
 
 ## Utilities
 
-These run on AmigaOS 3.x and do not need Emu68.
+These do not need Emu68.
 
 | Utility | What it does |
 |---|---|
-| [SolidWindow](https://github.com/flype44/SolidWindow) | solid window move and size, as a commodity |
-| [WebSpeedTest](https://github.com/flype44/WebSpeedTest) | Internet speed test, `webspeedtest.library` and MUI client |
+| [DiskFlush](https://github.com/flype44/DiskFlush) | flushes the pending writes of the file systems (AmigaOS 2.0 or later) |
+| [SolidWindow](https://github.com/flype44/SolidWindow) | solid window move and size, as a commodity (AmigaOS 3.x) |
+| [WebSpeedTest](https://github.com/flype44/WebSpeedTest) | Internet speed test, `webspeedtest.library` and MUI client (AmigaOS 3.x) |
 
 The requirements of each program (Emu68 version, MUI...) are given in its own documentation.
 

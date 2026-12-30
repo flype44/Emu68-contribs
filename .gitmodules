@@ -1,5 +1,5 @@
 [submodule "tools/DiskFlush"]
-	path = tools/DiskFlush
+	path = utilities/DiskFlush
 	url = https://github.com/flype44/DiskFlush.git
 [submodule "tools/Emu68DeviceTree"]
 	path = tools/Emu68DeviceTree
